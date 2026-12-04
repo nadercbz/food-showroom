@@ -1,0 +1,151 @@
+{
+  "kategorien": [
+    {
+      "id": "burger",
+      "name": "Burger",
+      "emoji": "🍔"
+    },
+    {
+      "id": "pizza",
+      "name": "Pizza",
+      "emoji": "🍕"
+    },
+    {
+      "id": "pasta",
+      "name": "Pasta",
+      "emoji": "🍝"
+    },
+    {
+      "id": "sushi",
+      "name": "Sushi",
+      "emoji": "🍣"
+    },
+    {
+      "id": "ramen",
+      "name": "Ramen und Nudelsuppen",
+      "emoji": "🍜"
+    },
+    {
+      "id": "asiatisch",
+      "name": "Asiatisch und Wok",
+      "emoji": "🥡"
+    },
+    {
+      "id": "koreanisch",
+      "name": "Koreanisch",
+      "emoji": "🥢"
+    },
+    {
+      "id": "indisch",
+      "name": "Indisch",
+      "emoji": "🍛"
+    },
+    {
+      "id": "reis",
+      "name": "Reis",
+      "emoji": "🍚"
+    },
+    {
+      "id": "bowls",
+      "name": "Bowls und Açaí",
+      "emoji": "🥣"
+    },
+    {
+      "id": "salat",
+      "name": "Salat",
+      "emoji": "🥗"
+    },
+    {
+      "id": "mexikanisch",
+      "name": "Mexikanisch",
+      "emoji": "🌮"
+    },
+    {
+      "id": "orientalisch",
+      "name": "Orientalisch und Döner",
+      "emoji": "🥙"
+    },
+    {
+      "id": "steak",
+      "name": "Steak und Fleisch",
+      "emoji": "🥩"
+    },
+    {
+      "id": "haehnchen",
+      "name": "Hähnchen und Wings",
+      "emoji": "🍗"
+    },
+    {
+      "id": "fisch",
+      "name": "Fisch und Meeresfrüchte",
+      "emoji": "🦐"
+    },
+    {
+      "id": "suppen",
+      "name": "Suppen und Eintopf",
+      "emoji": "🍲"
+    },
+    {
+      "id": "streetfood",
+      "name": "Streetfood und Pommes",
+      "emoji": "🍟"
+    },
+    {
+      "id": "sandwich",
+      "name": "Sandwich und Brot",
+      "emoji": "🥪"
+    },
+    {
+      "id": "fruehstueck",
+      "name": "Frühstück und Eier",
+      "emoji": "🍳"
+    },
+    {
+      "id": "kaese",
+      "name": "Käse und Fondue",
+      "emoji": "🧀"
+    },
+    {
+      "id": "desserts",
+      "name": "Desserts und Kuchen",
+      "emoji": "🍰"
+    },
+    {
+      "id": "eis",
+      "name": "Eis",
+      "emoji": "🍨"
+    },
+    {
+      "id": "gebaeck",
+      "name": "Gebäck und Süßes",
+      "emoji": "🥐"
+    },
+    {
+      "id": "getraenke",
+      "name": "Getränke",
+      "emoji": "🥤"
+    }
+  ],
+  "bilder": [
+    {
+      "id": "burger-1a241564931",
+      "kategorie": "burger",
+      "src": "media/burger/burger-1a241564931.jpg",
+      "w": 869,
+      "h": 1045,
+      "titel": "Crispy Chicken Burger",
+      "quelle": "Stocksy",
+      "url": "",
+      "winkel": "seitlich",
+      "tags": [
+        "crispy",
+        "ranch-sauce",
+        "gurken",
+        "hartes-licht",
+        "heller-hintergrund"
+      ],
+      "notiz": "Seitlich auf Augenhöhe, hartes Sonnenlicht von oben links, knusprige Panade als Star. Screenshot mit Stocksy Wasserzeichen.",
+      "datum": "2026-12-04"
+    }
+  ]
+}
