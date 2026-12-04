@@ -1,6 +1,11 @@
 {
   "kategorien": [
     {
+      "id": "mmaah",
+      "name": "Mmaah",
+      "emoji": "🍗"
+    },
+    {
       "id": "burger",
       "name": "Burger",
       "emoji": "🍔"
@@ -127,6 +132,729 @@
     }
   ],
   "bilder": [
+    {
+      "id": "mmaah-1a2415d754b",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d754b.jpg",
+      "w": 1800,
+      "h": 1538,
+      "titel": "Cheese Dip",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean",
+        "dip"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 16lHP_09_06_Website_Cheese.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d750b",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d750b.jpg",
+      "w": 1800,
+      "h": 1538,
+      "titel": "Chi Bap",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 177gp_Website_02-02_Chi-Bap.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d74cc",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d74cc.jpg",
+      "w": 1800,
+      "h": 1200,
+      "titel": "Plantbased BBQ Rice",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 1LsGq_08_Plantbased_BBQ.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d7487",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d7487.jpg",
+      "w": 1800,
+      "h": 1538,
+      "titel": "Chicken n Fries Bites",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 1Mz3M_Website_01-03_Chicken-n-Fries_Bites.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d7446",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d7446.jpg",
+      "w": 1800,
+      "h": 1250,
+      "titel": "Mandu Veggie",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 1ROGg_2026-09-10_Mandu_Veggie_Updated.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d7406",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d7406.jpg",
+      "w": 1800,
+      "h": 1200,
+      "titel": "Bul Gogi",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 1i95y_01_Bul_Gogi_.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d73bf",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d73bf.jpg",
+      "w": 1437,
+      "h": 877,
+      "titel": "Gäste beim Essen",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 1qf11_Lifestyle_1_.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d737f",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d737f.jpg",
+      "w": 1800,
+      "h": 1208,
+      "titel": "Mandu Bap",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 1yBKg_07-1_Mandu_Bap_edit.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d7340",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d7340.jpg",
+      "w": 1635,
+      "h": 1397,
+      "titel": "Blue Lemon Ade",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean",
+        "drink"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 2g4zM_20250507_MMAAH_DRINKS_BLUE_LEMON_FREISTELLER.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d7301",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d7301.jpg",
+      "w": 1800,
+      "h": 1200,
+      "titel": "Hot Gogi",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 2jklo_04_Hot_Gogi.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d72c0",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d72c0.jpg",
+      "w": 1800,
+      "h": 1250,
+      "titel": "Kimchi Pancake",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 2rOQY_2026-09-10_Kimchi_Pancake_Updated.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d7280",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d7280.jpg",
+      "w": 1800,
+      "h": 1200,
+      "titel": "Chicken Galbi",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 34cdl_05_Chicken_Galbi.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d7240",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d7240.jpg",
+      "w": 1800,
+      "h": 1200,
+      "titel": "Korean Katsu",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 3Cyd4_06_Korean_Katsu.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d71fc",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d71fc.jpg",
+      "w": 1800,
+      "h": 1538,
+      "titel": "Bucket Mix",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 3QWSD_2026-02-03_Homepage_BucketWings.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d71bb",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d71bb.jpg",
+      "w": 1800,
+      "h": 1538,
+      "titel": "Hongdae Chicken",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 3bjpv_Website_03-02_Hongdae-Chicken.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d717b",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d717b.jpg",
+      "w": 1800,
+      "h": 1538,
+      "titel": "Gangnam Beef Fries",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 3l66P_Website_03-01_Gangnam_Beef.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d713d",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d713d.jpg",
+      "w": 1800,
+      "h": 1250,
+      "titel": "Mandu Kimchi",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 3viTY_2026-09-10_Mandu_Kimchi_Updated.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d70ff",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d70ff.jpg",
+      "w": 1800,
+      "h": 1200,
+      "titel": "Kids Teriyaki",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 49gb7_01_Kids_Teriyaki.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d70c1",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d70c1.jpg",
+      "w": 1800,
+      "h": 1200,
+      "titel": "Korean Fries",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 4lBDd_01_Korean_Fries.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d7083",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d7083.jpg",
+      "w": 1800,
+      "h": 1200,
+      "titel": "Boneless Bites",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 59Cu4_01_Boneless_Bites.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d703b",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d703b.jpg",
+      "w": 1800,
+      "h": 1538,
+      "titel": "Plantbased BBQ Fries",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 5KnLz_Website_03-04_Plantbased-BBQ.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d6ff6",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d6ff6.jpg",
+      "w": 1800,
+      "h": 1538,
+      "titel": "Yangnyeom Dip",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean",
+        "dip"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 5ScZz_09_02_Website_Yangnyom.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d6fad",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d6fad.jpg",
+      "w": 1800,
+      "h": 1538,
+      "titel": "Gochu Mayo Dip",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean",
+        "dip"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 5TIRe_09_04_Website_Gochu-Mayo.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d6f6e",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d6f6e.jpg",
+      "w": 1440,
+      "h": 1230,
+      "titel": "K Cheese Fries",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 5WEts_2026-03-30_Website_Menubilder_K-Cheese_Fries.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d6f29",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d6f29.jpg",
+      "w": 1800,
+      "h": 1538,
+      "titel": "Bucket Wings",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 5gJ7S_2026-02-03_Homepage_BucketMix.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d6ee4",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d6ee4.jpg",
+      "w": 1800,
+      "h": 1538,
+      "titel": "Busan Spicy Fries",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 5ibtB_Website_03-03_Busan-Spicy.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d6ea0",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d6ea0.jpg",
+      "w": 1800,
+      "h": 1250,
+      "titel": "Mandu Beef",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 5qOdB_2026-09-10_Mandu_Beef_Updated.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d6e56",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d6e56.jpg",
+      "w": 1222,
+      "h": 1800,
+      "titel": "Purple Ade",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean",
+        "drink"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 5snxB_Purple.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d6e13",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d6e13.jpg",
+      "w": 1800,
+      "h": 1200,
+      "titel": "BBQ Wings",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 62D66_02_BBQ_Wings.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d6dd2",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d6dd2.jpg",
+      "w": 1440,
+      "h": 1230,
+      "titel": "BBQ Wings und Fries",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 63gOy_2026-03-30_Website_Menubilder_Chilsung.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d6d89",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d6d89.jpg",
+      "w": 1800,
+      "h": 1538,
+      "titel": "Chicken Wings und Fries",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 6Etd0_Website_01-04_Chicken-n-Fries_Wings.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d6d47",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d6d47.jpg",
+      "w": 1800,
+      "h": 1200,
+      "titel": "Reis",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 6ReT0_04_Rice.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d6d08",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d6d08.jpg",
+      "w": 1800,
+      "h": 1200,
+      "titel": "Korean Coleslaw Salat",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 6r4VP_02_Korean_Coleslaw_Salat.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d6cc5",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d6cc5.jpg",
+      "w": 1800,
+      "h": 1538,
+      "titel": "Soy Garlic Dip",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean",
+        "dip"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 747B5_09_01_Website_Soy-Garlic.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d6c7e",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d6c7e.jpg",
+      "w": 1635,
+      "h": 1397,
+      "titel": "Green Grape Ade",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean",
+        "drink"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 74CIg_20250507_MMAAH_GREEN_GRAPE_FREISTELLER.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d6c36",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d6c36.jpg",
+      "w": 1635,
+      "h": 1397,
+      "titel": "Cinnamon Pancake",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 7aUJ7_20250507_MMAAH_CINNAMON_PANCAKE_FREISTELLER.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d6bea",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d6bea.jpg",
+      "w": 1800,
+      "h": 1538,
+      "titel": "Bucket Bites",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 7r8po_2026-02-03_Homepage_BucketBites.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d6ba0",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d6ba0.jpg",
+      "w": 1800,
+      "h": 1538,
+      "titel": "Lemon Mayo Dip",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean",
+        "dip"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: 7sGLp_09_05_Website_Lemon-Mayo.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d6b3a",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d6b3a.jpg",
+      "w": 1800,
+      "h": 1200,
+      "titel": "BBQ Mix",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: bGLLN_03_BBQ_Mix.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d6a97",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d6a97.jpg",
+      "w": 1800,
+      "h": 1538,
+      "titel": "K BBQ Dip",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean",
+        "dip"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: fvIe5_09_03_Website_K-BBQ.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d6a15",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d6a15.jpg",
+      "w": 1800,
+      "h": 1200,
+      "titel": "Mandu Kids",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: lsK6r_02_Mandu_Kids.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2415d699f",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2415d699f.jpg",
+      "w": 1225,
+      "h": 1285,
+      "titel": "Chicken Bite in der Hand",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "",
+      "tags": [
+        "mmaah",
+        "korean"
+      ],
+      "notiz": "Echtes Produktfoto von mmaah.de, Original: ufbpQ_banner-hand.png",
+      "datum": "2026-12-04"
+    },
     {
       "id": "burger-1a241564931",
       "kategorie": "burger",
