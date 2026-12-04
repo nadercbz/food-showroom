@@ -133,6 +133,84 @@
   ],
   "bilder": [
     {
+      "id": "mmaah-1a2416865bf",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2416865bf.jpg",
+      "w": 1202,
+      "h": 1800,
+      "titel": "Glasierter Chicken Bite in der Hand",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "seitlich",
+      "tags": [
+        "mmaah",
+        "korean",
+        "chicken",
+        "glasur",
+        "hand"
+      ],
+      "notiz": "Ausschnitt aus dem Slider Juicy like a K-Drama, Werbetext weggeschnitten.",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a2416864e4",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a2416864e4.jpg",
+      "w": 1272,
+      "h": 1800,
+      "titel": "Cinnamon Pancakes auf der Gabel",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "seitlich",
+      "tags": [
+        "mmaah",
+        "korean",
+        "dessert",
+        "sirup"
+      ],
+      "notiz": "Ausschnitt aus dem Slider Original Korean Sweetness, Werbetext weggeschnitten.",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a241686401",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a241686401.jpg",
+      "w": 1800,
+      "h": 513,
+      "titel": "Loaded Fries mit K-BBQ",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "seitlich",
+      "tags": [
+        "mmaah",
+        "korean",
+        "fries",
+        "makro"
+      ],
+      "notiz": "Ausschnitt aus dem Slider Loaded Fries, Werbetext weggeschnitten.",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a241686341",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a241686341.jpg",
+      "w": 1800,
+      "h": 807,
+      "titel": "Gäste im Laden, Korean Streetfood",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "",
+      "tags": [
+        "mmaah",
+        "korean",
+        "lifestyle",
+        "neon",
+        "echte-szene"
+      ],
+      "notiz": "Echtes Foto aus dem Startseiten Slider (Slider_Web_Photo2). Warmes Neonlicht, Getränke und Essen im Vordergrund.",
+      "datum": "2026-12-04"
+    },
+    {
       "id": "mmaah-1a2415d754b",
       "kategorie": "mmaah",
       "src": "media/mmaah/mmaah-1a2415d754b.jpg",
