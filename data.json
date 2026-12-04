@@ -133,6 +133,168 @@
   ],
   "bilder": [
     {
+      "id": "mmaah-1a24171a52a",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a24171a52a.jpg",
+      "w": 1635,
+      "h": 1397,
+      "titel": "Coca-Cola Zero",
+      "quelle": "mmaah.de Menükarte",
+      "url": "https://www.mmaah.de/menu",
+      "winkel": "",
+      "tags": [
+        "mmaah",
+        "fremdprodukt",
+        "drink"
+      ],
+      "notiz": "Packshot aus der Mmaah Menükarte, Fremdprodukt. Original: 2UlV0_COCA_COLA_ZERO.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a24171a4d7",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a24171a4d7.jpg",
+      "w": 1440,
+      "h": 1230,
+      "titel": "Melona Eis",
+      "quelle": "mmaah.de Menükarte",
+      "url": "https://www.mmaah.de/menu",
+      "winkel": "",
+      "tags": [
+        "mmaah",
+        "fremdprodukt",
+        "dessert"
+      ],
+      "notiz": "Packshot aus der Mmaah Menükarte, Fremdprodukt. Original: 3CQjP_2026-05-28_Melona_Webstie.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a24171a487",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a24171a487.jpg",
+      "w": 1800,
+      "h": 1538,
+      "titel": "Milkis Original",
+      "quelle": "mmaah.de Menükarte",
+      "url": "https://www.mmaah.de/menu",
+      "winkel": "",
+      "tags": [
+        "mmaah",
+        "fremdprodukt",
+        "drink"
+      ],
+      "notiz": "Packshot aus der Mmaah Menükarte, Fremdprodukt. Original: 3tcYA_20251120_Milkis_website.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a24171a404",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a24171a404.jpg",
+      "w": 1800,
+      "h": 1538,
+      "titel": "Milkis Strawberry",
+      "quelle": "mmaah.de Menükarte",
+      "url": "https://www.mmaah.de/menu",
+      "winkel": "",
+      "tags": [
+        "mmaah",
+        "fremdprodukt",
+        "drink"
+      ],
+      "notiz": "Packshot aus der Mmaah Menükarte, Fremdprodukt. Original: 45LjG_2026-04-17_Milkis_Strawberry.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a24171a385",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a24171a385.jpg",
+      "w": 1635,
+      "h": 1397,
+      "titel": "Coca-Cola",
+      "quelle": "mmaah.de Menükarte",
+      "url": "https://www.mmaah.de/menu",
+      "winkel": "",
+      "tags": [
+        "mmaah",
+        "fremdprodukt",
+        "drink"
+      ],
+      "notiz": "Packshot aus der Mmaah Menükarte, Fremdprodukt. Original: 4RVVb_26289119_digital-image_COCA_COLA.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a24171a337",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a24171a337.jpg",
+      "w": 1635,
+      "h": 1397,
+      "titel": "Fanta",
+      "quelle": "mmaah.de Menükarte",
+      "url": "https://www.mmaah.de/menu",
+      "winkel": "",
+      "tags": [
+        "mmaah",
+        "fremdprodukt",
+        "drink"
+      ],
+      "notiz": "Packshot aus der Mmaah Menükarte, Fremdprodukt. Original: 4oqHo_FANTA.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a24171a2e6",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a24171a2e6.jpg",
+      "w": 1800,
+      "h": 1538,
+      "titel": "Pepero",
+      "quelle": "mmaah.de Menükarte",
+      "url": "https://www.mmaah.de/menu",
+      "winkel": "",
+      "tags": [
+        "mmaah",
+        "fremdprodukt",
+        "dessert"
+      ],
+      "notiz": "Packshot aus der Mmaah Menükarte, Fremdprodukt. Original: 4rNiU_2026-04-17_Pepero_set.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a24171a25e",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a24171a25e.jpg",
+      "w": 1635,
+      "h": 1397,
+      "titel": "Viva con Agua laut",
+      "quelle": "mmaah.de Menükarte",
+      "url": "https://www.mmaah.de/menu",
+      "winkel": "",
+      "tags": [
+        "mmaah",
+        "fremdprodukt",
+        "drink"
+      ],
+      "notiz": "Packshot aus der Mmaah Menükarte, Fremdprodukt. Original: 7rNnu_VIVA_CON_AGUA_LAUT.png",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "mmaah-1a24171a20b",
+      "kategorie": "mmaah",
+      "src": "media/mmaah/mmaah-1a24171a20b.jpg",
+      "w": 1635,
+      "h": 1397,
+      "titel": "Viva con Agua leise",
+      "quelle": "mmaah.de Menükarte",
+      "url": "https://www.mmaah.de/menu",
+      "winkel": "",
+      "tags": [
+        "mmaah",
+        "fremdprodukt",
+        "drink"
+      ],
+      "notiz": "Packshot aus der Mmaah Menükarte, Fremdprodukt. Original: Xi5Lm_VIVA_CON_AGUA_LEISE.png",
+      "datum": "2026-12-04"
+    },
+    {
       "id": "mmaah-1a2416865bf",
       "kategorie": "mmaah",
       "src": "media/mmaah/mmaah-1a2416865bf.jpg",
@@ -439,7 +601,7 @@
       "src": "media/mmaah/mmaah-1a2415d71fc.jpg",
       "w": 1800,
       "h": 1538,
-      "titel": "Bucket Mix",
+      "titel": "Bucket Wings",
       "quelle": "mmaah.de",
       "url": "https://www.mmaah.de",
       "winkel": "45",
@@ -628,7 +790,7 @@
       "src": "media/mmaah/mmaah-1a2415d6f29.jpg",
       "w": 1800,
       "h": 1538,
-      "titel": "Bucket Wings",
+      "titel": "Bucket Mix",
       "quelle": "mmaah.de",
       "url": "https://www.mmaah.de",
       "winkel": "45",
@@ -714,13 +876,14 @@
       "src": "media/mmaah/mmaah-1a2415d6dd2.jpg",
       "w": 1440,
       "h": 1230,
-      "titel": "BBQ Wings und Fries",
+      "titel": "Chilsung Cider",
       "quelle": "mmaah.de",
       "url": "https://www.mmaah.de",
-      "winkel": "45",
+      "winkel": "",
       "tags": [
         "mmaah",
-        "korean"
+        "drink",
+        "fremdprodukt"
       ],
       "notiz": "Echtes Produktfoto von mmaah.de, Original: 63gOy_2026-03-30_Website_Menubilder_Chilsung.png",
       "datum": "2026-12-04"
@@ -731,7 +894,7 @@
       "src": "media/mmaah/mmaah-1a2415d6d89.jpg",
       "w": 1800,
       "h": 1538,
-      "titel": "Chicken Wings und Fries",
+      "titel": "BBQ Wings und Fries",
       "quelle": "mmaah.de",
       "url": "https://www.mmaah.de",
       "winkel": "45",
