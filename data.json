@@ -133,6 +133,128 @@
   ],
   "bilder": [
     {
+      "id": "burger-1a24664407c",
+      "kategorie": "burger",
+      "src": "media/burger/burger-1a24664407c.jpg",
+      "w": 926,
+      "h": 1312,
+      "titel": "Bacon und Käse Makro",
+      "quelle": "von Nader",
+      "url": "",
+      "winkel": "makro",
+      "tags": [
+        "bacon",
+        "cheddar",
+        "sauce",
+        "makro",
+        "pretzel-bun"
+      ],
+      "notiz": "Extremes Makro: krosser Bacon, laufender Cheddar und helle Sauce mit Pfefferpunkten.",
+      "datum": "2026-12-05"
+    },
+    {
+      "id": "burger-1a246644041",
+      "kategorie": "burger",
+      "src": "media/burger/burger-1a246644041.jpg",
+      "w": 894,
+      "h": 978,
+      "titel": "Double Smash auf Brusco Papier",
+      "quelle": "von Nader",
+      "url": "",
+      "winkel": "seitlich",
+      "tags": [
+        "smash",
+        "cheddar",
+        "gurken",
+        "zwiebeln",
+        "heller-hintergrund",
+        "edelstahl"
+      ],
+      "notiz": "Auf Edelstahl Theke, heller grauer Hintergrund, viel Luft oben, sehr krosse Pattys.",
+      "datum": "2026-12-05"
+    },
+    {
+      "id": "burger-1a246644008",
+      "kategorie": "burger",
+      "src": "media/burger/burger-1a246644008.jpg",
+      "w": 716,
+      "h": 772,
+      "titel": "Smash Burger mit Röstzwiebeln",
+      "quelle": "von Nader",
+      "url": "",
+      "winkel": "seitlich",
+      "tags": [
+        "smash",
+        "cheddar",
+        "roestzwiebeln",
+        "burgerpapier",
+        "dunkler-hintergrund"
+      ],
+      "notiz": "Auf bedrucktem Smashed Papier, dunkler Hintergrund, Sauce unten sichtbar.",
+      "datum": "2026-12-05"
+    },
+    {
+      "id": "burger-1a246643fcb",
+      "kategorie": "burger",
+      "src": "media/burger/burger-1a246643fcb.jpg",
+      "w": 806,
+      "h": 880,
+      "titel": "Smash mit Onion Rings, Pommes und Dip",
+      "quelle": "von Nader",
+      "url": "",
+      "winkel": "seitlich",
+      "tags": [
+        "smash",
+        "cheddar",
+        "onion-rings",
+        "pommes",
+        "dip",
+        "tablett"
+      ],
+      "notiz": "Auf Metalltablett, Pommes Box und Dip unscharf im Hintergrund, Trüffel Mayo läuft.",
+      "datum": "2026-12-05"
+    },
+    {
+      "id": "burger-1a246643f8b",
+      "kategorie": "burger",
+      "src": "media/burger/burger-1a246643f8b.jpg",
+      "w": 890,
+      "h": 1168,
+      "titel": "Swiss Cheese Smash auf Kraftpapier",
+      "quelle": "von Nader",
+      "url": "",
+      "winkel": "makro",
+      "tags": [
+        "smash",
+        "schmelzkaese",
+        "pilze",
+        "kraftpapier",
+        "kruste"
+      ],
+      "notiz": "Sehr nah, laufender weißer Käse über krosser Kruste, Bun mit Glanzlicht.",
+      "datum": "2026-12-05"
+    },
+    {
+      "id": "burger-1a246643f4a",
+      "kategorie": "burger",
+      "src": "media/burger/burger-1a246643f4a.jpg",
+      "w": 648,
+      "h": 1272,
+      "titel": "Sesam Burger mit Zwiebelkonfitüre",
+      "quelle": "von Nader",
+      "url": "",
+      "winkel": "seitlich",
+      "tags": [
+        "sesam",
+        "brioche",
+        "karamellzwiebeln",
+        "radicchio",
+        "heller-hintergrund"
+      ],
+      "notiz": "Hochformat Nahaufnahme, glänzender Sesam Bun, Käse läuft, heller Hintergrund, Saucentropfen auf dem Tisch.",
+      "datum": "2026-12-05"
+    },
+    {
       "id": "burger-1a2465bbba5",
       "kategorie": "burger",
       "src": "media/burger/burger-1a2465bbba5.jpg",
