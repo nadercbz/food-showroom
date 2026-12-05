@@ -3,12 +3,14 @@
     {
       "id": "mmaah",
       "name": "Mmaah",
-      "emoji": "🍗"
+      "emoji": "🍗",
+      "cover": "mmaah-1a2415d6f29"
     },
     {
       "id": "burger",
       "name": "Burger",
-      "emoji": "🍔"
+      "emoji": "🍔",
+      "cover": "burger-1a246644008"
     },
     {
       "id": "pizza",
@@ -129,9 +131,114 @@
       "id": "getraenke",
       "name": "Getränke",
       "emoji": "🥤"
+    },
+    {
+      "id": "chicken-bites",
+      "name": "Chicken Bites",
+      "emoji": "🍗",
+      "cover": "chicken-bites-1a2466a0cad"
     }
   ],
   "bilder": [
+    {
+      "id": "chicken-bites-1a2466a0cad",
+      "kategorie": "chicken-bites",
+      "src": "media/chicken-bites/chicken-bites-1a2466a0cad.jpg",
+      "w": 736,
+      "h": 920,
+      "titel": "Tender mit Sauce vor Gelb",
+      "quelle": "von Nader",
+      "url": "",
+      "winkel": "seitlich",
+      "tags": [
+        "tender",
+        "sauce",
+        "hand",
+        "gelber-hintergrund",
+        "tuerkis"
+      ],
+      "notiz": "Von oben gehalten, laufende helle Sauce, gelber Hintergrund, türkiser Nagellack. Herkunft prüfen: wirkt eventuell KI generiert.",
+      "datum": "2026-12-05"
+    },
+    {
+      "id": "chicken-bites-1a2466a0c70",
+      "kategorie": "chicken-bites",
+      "src": "media/chicken-bites/chicken-bites-1a2466a0c70.jpg",
+      "w": 736,
+      "h": 978,
+      "titel": "Glasierte Chicken Bites mit Sesam",
+      "quelle": "von Nader",
+      "url": "",
+      "winkel": "45",
+      "tags": [
+        "glasur",
+        "sesam",
+        "weisser-hintergrund",
+        "makro"
+      ],
+      "notiz": "Stark glänzende Glasur, weißer Studio Hintergrund. Herkunft prüfen: wirkt eventuell KI generiert.",
+      "datum": "2026-12-05"
+    },
+    {
+      "id": "chicken-bites-1a2466a0c39",
+      "kategorie": "chicken-bites",
+      "src": "media/chicken-bites/chicken-bites-1a2466a0c39.jpg",
+      "w": 400,
+      "h": 674,
+      "titel": "Glasierter Bite mit Sauce, rotes Licht",
+      "quelle": "von Nader",
+      "url": "",
+      "winkel": "seitlich",
+      "tags": [
+        "glasur",
+        "sauce",
+        "hand",
+        "rotes-licht",
+        "person"
+      ],
+      "notiz": "Nah vor der Kamera gehalten, Person unscharf dahinter, rotes und blaues Farblicht.",
+      "datum": "2026-12-05"
+    },
+    {
+      "id": "chicken-bites-1a2466a0bf7",
+      "kategorie": "chicken-bites",
+      "src": "media/chicken-bites/chicken-bites-1a2466a0bf7.jpg",
+      "w": 736,
+      "h": 1308,
+      "titel": "Tender im Käse Dip",
+      "quelle": "von Nader",
+      "url": "",
+      "winkel": "seitlich",
+      "tags": [
+        "tender",
+        "dip",
+        "sauce",
+        "knusprig",
+        "heller-hintergrund"
+      ],
+      "notiz": "Sauce quillt über den Becher, sehr feine Panade, weißer Hintergrund, hartes Licht mit Schatten.",
+      "datum": "2026-12-05"
+    },
+    {
+      "id": "chicken-bites-1a2466a0bb7",
+      "kategorie": "chicken-bites",
+      "src": "media/chicken-bites/chicken-bites-1a2466a0bb7.jpg",
+      "w": 736,
+      "h": 1104,
+      "titel": "Aufgebrochenes Fried Chicken in den Händen",
+      "quelle": "von Nader",
+      "url": "",
+      "winkel": "seitlich",
+      "tags": [
+        "fried-chicken",
+        "saftig",
+        "fasern",
+        "haende",
+        "dunkler-hintergrund"
+      ],
+      "notiz": "Zwei Hände brechen das Stück auf, saftige Fleischfasern, schwarzes Shirt als Hintergrund, warmes Licht.",
+      "datum": "2026-12-05"
+    },
     {
       "id": "burger-1a24664407c",
       "kategorie": "burger",

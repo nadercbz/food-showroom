@@ -94,7 +94,7 @@ function render(){
   if(!k){
     $('#crumb').textContent='';
     $('#main').innerHTML=`<div class="intro"><h1>Echtes Essen,<br>echtes Licht.</h1><p>${D.bilder.length} Referenzen in ${D.kategorien.length} Kategorien. Nur echte Food Fotografie, keine KI Bilder.</p></div>
-    <div class="grid">${D.kategorien.map(k=>{const bs=D.bilder.filter(b=>b.kategorie===k.id),c=bs[0];
+    <div class="grid">${D.kategorien.map(k=>{const bs=D.bilder.filter(b=>b.kategorie===k.id),c=bs.find(b=>b.id===k.cover)||bs[0];
       return `<a class="kat" href="#/${k.id}">${c?`<img loading="lazy" src="${esc(c.src)}" alt="">`:`<div class="leer">${k.emoji}</div>`}<div class="info"><span class="name">${esc(k.name)}</span><span class="n">${bs.length}</span></div></a>`}).join('')}</div>`;return}
   const alle=D.bilder.filter(b=>b.kategorie===k.id);
   liste=winkel==='alle'?alle:alle.filter(b=>b.winkel===winkel);
