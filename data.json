@@ -16,7 +16,7 @@
       "id": "chicken-bites",
       "name": "Chicken Bites",
       "emoji": "🍗",
-      "cover": "chicken-bites-1a2466a0cad"
+      "cover": "chicken-bites-1a2466a0bf7"
     },
     {
       "id": "pizza",
@@ -140,45 +140,6 @@
     }
   ],
   "bilder": [
-    {
-      "id": "chicken-bites-1a2466a0cad",
-      "kategorie": "chicken-bites",
-      "src": "media/chicken-bites/chicken-bites-1a2466a0cad.jpg",
-      "w": 736,
-      "h": 920,
-      "titel": "Tender mit Sauce vor Gelb",
-      "quelle": "von Nader",
-      "url": "",
-      "winkel": "seitlich",
-      "tags": [
-        "tender",
-        "sauce",
-        "hand",
-        "gelber-hintergrund",
-        "tuerkis"
-      ],
-      "notiz": "Von oben gehalten, laufende helle Sauce, gelber Hintergrund, türkiser Nagellack. Herkunft prüfen: wirkt eventuell KI generiert.",
-      "datum": "2026-12-05"
-    },
-    {
-      "id": "chicken-bites-1a2466a0c70",
-      "kategorie": "chicken-bites",
-      "src": "media/chicken-bites/chicken-bites-1a2466a0c70.jpg",
-      "w": 736,
-      "h": 978,
-      "titel": "Glasierte Chicken Bites mit Sesam",
-      "quelle": "von Nader",
-      "url": "",
-      "winkel": "45",
-      "tags": [
-        "glasur",
-        "sesam",
-        "weisser-hintergrund",
-        "makro"
-      ],
-      "notiz": "Stark glänzende Glasur, weißer Studio Hintergrund. Herkunft prüfen: wirkt eventuell KI generiert.",
-      "datum": "2026-12-05"
-    },
     {
       "id": "chicken-bites-1a2466a0c39",
       "kategorie": "chicken-bites",
