@@ -19,6 +19,11 @@
       "cover": "chicken-bites-1a2466a0bf7"
     },
     {
+      "id": "pommes",
+      "name": "Pommes",
+      "emoji": "🍟"
+    },
+    {
       "id": "pizza",
       "name": "Pizza",
       "emoji": "🍕"
@@ -100,8 +105,8 @@
     },
     {
       "id": "streetfood",
-      "name": "Streetfood und Pommes",
-      "emoji": "🍟"
+      "name": "Streetfood",
+      "emoji": "🌭"
     },
     {
       "id": "sandwich",
@@ -140,6 +145,108 @@
     }
   ],
   "bilder": [
+    {
+      "id": "pommes-1a24671cdb6",
+      "kategorie": "pommes",
+      "src": "media/pommes/pommes-1a24671cdb6.jpg",
+      "w": 1800,
+      "h": 1200,
+      "titel": "K-Fries (Mmaah)",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "pommes",
+        "mmaah"
+      ],
+      "notiz": "Echtes Mmaah Foto, auch in der Kategorie Mmaah.",
+      "datum": "2026-12-05"
+    },
+    {
+      "id": "pommes-1a24671cd79",
+      "kategorie": "pommes",
+      "src": "media/pommes/pommes-1a24671cd79.jpg",
+      "w": 1800,
+      "h": 1538,
+      "titel": "Gangnam Beef Fries (Mmaah)",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "pommes",
+        "mmaah"
+      ],
+      "notiz": "Echtes Mmaah Foto, auch in der Kategorie Mmaah.",
+      "datum": "2026-12-05"
+    },
+    {
+      "id": "pommes-1a24671cd3b",
+      "kategorie": "pommes",
+      "src": "media/pommes/pommes-1a24671cd3b.jpg",
+      "w": 1800,
+      "h": 1538,
+      "titel": "Hongdae Chicken (Mmaah)",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "pommes",
+        "mmaah"
+      ],
+      "notiz": "Echtes Mmaah Foto, auch in der Kategorie Mmaah.",
+      "datum": "2026-12-05"
+    },
+    {
+      "id": "pommes-1a24671ccfc",
+      "kategorie": "pommes",
+      "src": "media/pommes/pommes-1a24671ccfc.jpg",
+      "w": 1800,
+      "h": 1538,
+      "titel": "Busan Spicy Fries (Mmaah)",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "pommes",
+        "mmaah"
+      ],
+      "notiz": "Echtes Mmaah Foto, auch in der Kategorie Mmaah.",
+      "datum": "2026-12-05"
+    },
+    {
+      "id": "pommes-1a24671ccbd",
+      "kategorie": "pommes",
+      "src": "media/pommes/pommes-1a24671ccbd.jpg",
+      "w": 1800,
+      "h": 1538,
+      "titel": "Seoul Veggie (BBQ Fries) (Mmaah)",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "pommes",
+        "mmaah"
+      ],
+      "notiz": "Echtes Mmaah Foto, auch in der Kategorie Mmaah.",
+      "datum": "2026-12-05"
+    },
+    {
+      "id": "pommes-1a24671cc7a",
+      "kategorie": "pommes",
+      "src": "media/pommes/pommes-1a24671cc7a.jpg",
+      "w": 1800,
+      "h": 513,
+      "titel": "Loaded Fries mit K-BBQ (Mmaah)",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "seitlich",
+      "tags": [
+        "pommes",
+        "mmaah"
+      ],
+      "notiz": "Echtes Mmaah Foto, auch in der Kategorie Mmaah.",
+      "datum": "2026-12-05"
+    },
     {
       "id": "chicken-bites-1a2466a0c39",
       "kategorie": "chicken-bites",
