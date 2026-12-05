@@ -21,7 +21,8 @@
     {
       "id": "pommes",
       "name": "Pommes",
-      "emoji": "🍟"
+      "emoji": "🍟",
+      "cover": "pommes-1a246729d39"
     },
     {
       "id": "pizza",
@@ -145,6 +146,24 @@
     }
   ],
   "bilder": [
+    {
+      "id": "pommes-1a246729d39",
+      "kategorie": "pommes",
+      "src": "media/pommes/pommes-1a246729d39.jpg",
+      "w": 1440,
+      "h": 1230,
+      "titel": "K-Cheese Fries (Mmaah)",
+      "quelle": "mmaah.de",
+      "url": "https://www.mmaah.de",
+      "winkel": "45",
+      "tags": [
+        "pommes",
+        "mmaah",
+        "kaese"
+      ],
+      "notiz": "Echtes Mmaah Foto, auch in der Kategorie Mmaah.",
+      "datum": "2026-12-05"
+    },
     {
       "id": "pommes-1a24671cdb6",
       "kategorie": "pommes",
@@ -1170,7 +1189,7 @@
       "src": "media/mmaah/mmaah-1a2415d6f6e.jpg",
       "w": 1440,
       "h": 1230,
-      "titel": "K Cheese Fries",
+      "titel": "K-Cheese Fries",
       "quelle": "mmaah.de",
       "url": "https://www.mmaah.de",
       "winkel": "45",
