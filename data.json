@@ -133,6 +133,106 @@
   ],
   "bilder": [
     {
+      "id": "burger-1a2465bbba5",
+      "kategorie": "burger",
+      "src": "media/burger/burger-1a2465bbba5.jpg",
+      "w": 834,
+      "h": 930,
+      "titel": "Triple Cheeseburger mit Sauce",
+      "quelle": "von Nader",
+      "url": "",
+      "winkel": "seitlich",
+      "tags": [
+        "smash",
+        "cheddar",
+        "sauce",
+        "holz",
+        "dunkler-hintergrund"
+      ],
+      "notiz": "Auf Holzbrett, dunkler Hintergrund, Sauce läuft über alle drei Pattys, Seitenlicht.",
+      "datum": "2026-12-05"
+    },
+    {
+      "id": "burger-1a2465bbb68",
+      "kategorie": "burger",
+      "src": "media/burger/burger-1a2465bbb68.jpg",
+      "w": 886,
+      "h": 844,
+      "titel": "Smash Burger Nahaufnahme mit Gurken",
+      "quelle": "von Nader",
+      "url": "",
+      "winkel": "seitlich",
+      "tags": [
+        "smash",
+        "cheddar",
+        "gurken",
+        "zwiebeln",
+        "makro",
+        "hand"
+      ],
+      "notiz": "Extreme Nahaufnahme in der Hand, Bun mit Fingerabdrücken, Zwiebelwürfel und Sauce, sehr knusprige Kruste.",
+      "datum": "2026-12-05"
+    },
+    {
+      "id": "burger-1a2465bbb2c",
+      "kategorie": "burger",
+      "src": "media/burger/burger-1a2465bbb2c.jpg",
+      "w": 896,
+      "h": 984,
+      "titel": "Pilz Swiss Burger in den Händen",
+      "quelle": "von Nader",
+      "url": "",
+      "winkel": "seitlich",
+      "tags": [
+        "pilze",
+        "schmelzkaese",
+        "hand",
+        "gelber-hintergrund"
+      ],
+      "notiz": "Mit beiden Händen gehalten, laufender heller Käse, gelber unscharfer Hintergrund, hartes Licht.",
+      "datum": "2026-12-05"
+    },
+    {
+      "id": "burger-1a2465bbaf4",
+      "kategorie": "burger",
+      "src": "media/burger/burger-1a2465bbaf4.jpg",
+      "w": 716,
+      "h": 710,
+      "titel": "Double Smash im Papier",
+      "quelle": "von Nader",
+      "url": "",
+      "winkel": "seitlich",
+      "tags": [
+        "smash",
+        "cheddar",
+        "zwiebeln",
+        "papier",
+        "hand"
+      ],
+      "notiz": "In Burgerpapier gehalten, warmes Licht, Pommes unscharf im Vordergrund rechts.",
+      "datum": "2026-12-05"
+    },
+    {
+      "id": "burger-1a2465bbab1",
+      "kategorie": "burger",
+      "src": "media/burger/burger-1a2465bbab1.jpg",
+      "w": 894,
+      "h": 778,
+      "titel": "Smash Burger in der Hand, Küche",
+      "quelle": "von Nader",
+      "url": "",
+      "winkel": "seitlich",
+      "tags": [
+        "smash",
+        "cheddar",
+        "hand",
+        "kueche",
+        "kruste"
+      ],
+      "notiz": "Burger nah vor der Kamera gehalten, Person unscharf dahinter, dunkle krosse Smash Kruste, Fliesen und Küche im Hintergrund.",
+      "datum": "2026-12-05"
+    },
+    {
       "id": "mmaah-1a24171a52a",
       "kategorie": "mmaah",
       "src": "media/mmaah/mmaah-1a24171a52a.jpg",
