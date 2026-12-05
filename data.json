@@ -13,6 +13,12 @@
       "cover": "burger-1a246644008"
     },
     {
+      "id": "chicken-bites",
+      "name": "Chicken Bites",
+      "emoji": "🍗",
+      "cover": "chicken-bites-1a2466a0cad"
+    },
+    {
       "id": "pizza",
       "name": "Pizza",
       "emoji": "🍕"
@@ -131,12 +137,6 @@
       "id": "getraenke",
       "name": "Getränke",
       "emoji": "🥤"
-    },
-    {
-      "id": "chicken-bites",
-      "name": "Chicken Bites",
-      "emoji": "🍗",
-      "cover": "chicken-bites-1a2466a0cad"
     }
   ],
   "bilder": [
